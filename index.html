@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Amel Hasić - Experienced Software Engineer & Frontend Developer specialized in modern web applications, mobile development, and machine learning solutions.">
+    <meta name="keywords" content="Amel Hasić, Software Engineer, Frontend Developer, Web Development, Mobile Apps, Machine Learning, Portfolio, Bosnia, Webflow, Angular, Python, Django">
+    <meta name="author" content="Amel Hasić">
+    
+    <!-- SEO and Domain -->
+    <link rel="canonical" href="https://amelhasic.dev/">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://amelhasic.dev/">
+    <meta property="og:title" content="Amel Hasić - Software Engineer Portfolio">
+    <meta property="og:description" content="Experienced Software Engineer & Frontend Developer specialized in modern web applications">
+    <meta property="og:site_name" content="Amel Hasić Portfolio">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://amelhasic.dev/">
+    <meta property="twitter:title" content="Amel Hasić - Software Engineer Portfolio">
+    <meta property="twitter:description" content="Experienced Software Engineer & Frontend Developer">
+
+    <title>Amel Hasić - Software Engineer Portfolio</title>
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-R0Z8HFEEVT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-R0Z8HFEEVT');
+    </script>
+    
+    <!-- DNS Prefetch for Performance -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//fonts.gstatic.com">
+    <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="//cdn.jsdelivr.net">
+    <link rel="dns-prefetch" href="//flagcdn.com">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://flagcdn.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link rel="preload" as="image" href="assets/profile.png" imagesrcset="" imagesizes="(max-width: 768px) 280px, (max-width: 480px) 220px, 350px">
+    <link rel="stylesheet" href="styles.css"> <!-- Link to external CSS file -->
+    <style>
+        /* Fallback: ensure tech icons are visible even if animation JS/CSS hides them */
+        #technologies .parallax-element { opacity: 1 !important; transform: none !important; }
+    </style>
+
+    <!-- Favicon -->
+	<link rel="icon" type="image/png" sizes="256x256" href="assets/Computer-Desktop-256 (1).png">
+	<link rel="icon" type="image/png" sizes="32x32" href="assets/Computer-Desktop-256 (1).png">
+	<link rel="icon" type="image/png" sizes="16x16" href="assets/Computer-Desktop-256 (1).png">
+	<link rel="apple-touch-icon" href="assets/Computer-Desktop-256 (1).png">
+	<link rel="shortcut icon" href="assets/Computer-Desktop-256 (1).png">
+	<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+	<link rel="icon" type="image/png" sizes="64x64" href="assets/internet-flaticon.png">
+	<link rel="license" href="https://www.flaticon.com/free-icons/internet">
+	<meta name="theme-color" content="#2563eb">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <nav>
+            <a href="#" class="logo">Amel Hasić</a>
+
+            <!-- Desktop Navigation Menu -->
+            <ul class="desktop-nav">
+                <li><a href="#hero" data-i18n="nav.home">Home</a></li>
+                <li><a href="#technologies" data-i18n="nav.technologies">Technologies</a></li>
+                <li><a href="#testimonials" data-i18n="nav.testimonials">Testimonials</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+
+            <!-- Mobile Navigation Menu -->
+            <ul id="mobileMenu" class="mobile-nav">
+                <li id="mobileLanguageSlot" class="language-item"></li>
+                <li><a href="#hero" data-i18n="nav.home">Home</a></li>
+                <li><a href="#technologies" data-i18n="nav.technologies">Technologies</a></li>
+                <li><a href="#testimonials" data-i18n="nav.testimonials">Testimonials</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+
+            <!-- Language Selector -->
+            <div id="desktopLanguageSlot">
+                <div class="language-selector" id="languageSelector">
+                    <button class="language-btn" id="languageBtn">
+                        <span class="flag flag-en"></span>
+                        <span class="language-text">English</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="language-options" id="languageOptions">
+                        <button class="language-option" data-lang="en">
+                            <span class="flag flag-en"></span>
+                            <span>English</span>
+                        </button>
+                        <button class="language-option" data-lang="bs">
+                            <span class="flag flag-bs"></span>
+                            <span>Bosanski</span>
+                        </button>
+                        <button class="language-option" data-lang="de">
+                            <span class="flag flag-de"></span>
+                            <span>Deutsch</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Menu Toggle - Moved to right -->
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </nav>
+        
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="parallax-container">
+        <div class="parallax-bg parallax-element"></div>
+        <div class="bg-pattern"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="experience-badge" data-i18n="hero.experience">4+ Years Experience</span>
+                </div>
+                <h1 class="parallax-text" data-i18n="hero.name">Amel Hasić</h1>
+                <h2 class="hero-subtitle parallax-text" data-i18n="hero.title">Software Engineer & Frontend Developer</h2>
+                <p class="parallax-text" data-i18n="hero.intro">Software engineer experienced in Front-end development. Interested in development of Mobile applications, Cloud technology and Machine Learning.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary parallax-text" data-i18n="hero.cta" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Let's work together</button>
+                    <a href="https://github.com/amelhasic23" target="_blank" class="btn-secondary parallax-text" data-i18n="hero.portfolio">View Portfolio</a>
+                </div>
+                <div class="hero-social">
+                    <div class="social-media">
+                        <a href="https://www.linkedin.com/in/amel-hasi%C4%87-128485247/" class="social-icon linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/amelhasic23" class="social-icon github" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://wa.me/387603103117" class="social-icon whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp: 060 310 3117">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="viber://chat?number=%2B387603103117" class="social-icon viber" target="_blank" rel="noopener noreferrer" aria-label="Viber" title="Viber: 060 310 3117">
+                            <i class="fab fa-viber"></i>
+                        </a>
+                        <a href="tel:+387603103117" class="social-icon phone" aria-label="Call" title="Call: 060 310 3117">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                        <a href="mailto:amelhasic23@outlook.com" class="social-icon email" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image float-animation">
+                <img src="assets/profile.png"
+                     alt="Amel Hasić profile photo"
+                     class="parallax-element"
+                     width="350" height="350"
+                     fetchpriority="high" decoding="async">
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section id="technologies" class="parallax-container">
+        <div class="parallax-bg parallax-element"></div>
+        <div class="container">
+            <h2 class="scroll-animate" data-i18n="tech.title">Technologies I Work With</h2>
+            <p class="scroll-animate" data-i18n="tech.subtitle">Building modern web applications with cutting-edge technologies</p>
+            <div class="tech-grid">
+                <div class="tech-category">
+                    <h3 data-i18n="tech.frontend">Frontend</h3>
+                    <div class="tech-items">
+                        <div class="tech-item html">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" style="width:2rem;height:2rem;display:inline-block;" loading="lazy" decoding="async">
+                            <span>HTML5</span>
+                        </div>
+                        <div class="tech-item css">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" style="width:2rem;height:2rem;display:inline-block;" loading="lazy" decoding="async">
+                            <span>CSS3</span>
+                        </div>
+                        <div class="tech-item js">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" style="width:2rem;height:2rem;display:inline-block;" loading="lazy" decoding="async">
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="tech-item typescript">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" style="width:2rem;height:2rem;display:inline-block;" loading="lazy" decoding="async">
+                            <span>TypeScript</span>
+                        </div>
+                        <div class="tech-item angular">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-plain.svg" alt="Angular" style="width:2rem;height:2rem;display:inline-block;" loading="lazy" decoding="async">
+                            <span>Angular</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3 data-i18n="tech.backend">Backend</h3>
+                    <div class="tech-items">
+                        <div class="tech-item python">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" style="width:2rem;height:2rem;display:inline-block;" loading="lazy" decoding="async">
+                            <span>Python</span>
+                        </div>
+                        <div class="tech-item django">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="Django" style="width:2rem;height:2rem;display:inline-block;" loading="lazy" decoding="async">
+                            <span>Django</span>
+                        </div>
+                        <div class="tech-item mysql">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" style="width:2rem;height:2rem;display:inline-block;" loading="lazy" decoding="async">
+                            <span>MySQL</span>
+                        </div>
+                        <div class="tech-item sql">
+                            <i class="fas fa-database"></i>
+                            <span>SQL</span>
+                        </div>
+                        <div class="tech-item node">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" style="width:2rem;height:2rem;display:inline-block;" loading="lazy" decoding="async">
+                            <span>Node.js</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3 data-i18n="tech.design-tools">Design & Tools</h3>
+                    <div class="tech-items">
+                        <div class="tech-item webflow">
+                            <img src="https://img.icons8.com/color/48/webflow.png" alt="Webflow" style="width:2rem;height:2rem;display:inline-block;" loading="lazy" decoding="async">
+                            <span>Webflow</span>
+                        </div>
+                        <div class="tech-item git">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" style="width:2rem;height:2rem;display:inline-block;" loading="lazy" decoding="async">
+                            <span>Git</span>
+                        </div>
+                        <div class="tech-item figma">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" style="width:2rem;height:2rem;display:inline-block;" loading="lazy" decoding="async">
+                            <span>Figma</span>
+                        </div>
+                        <div class="tech-item docker">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" style="width:2rem;height:2rem;display:inline-block;" loading="lazy" decoding="async">
+                            <span>Docker</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Icon credits (as provided) -->
+            <div class="icon-credits" style="font-size:12px;opacity:.75;margin-top:12px;">
+                <a href="https://www.flaticon.com/free-icons/html" title="html icons">Html icons created by Freepik - Flaticon</a> ·
+                <a href="https://www.flaticon.com/free-icons/css-3" title="css 3 icons">Css 3 icons created by Freepik - Flaticon</a> ·
+                <a href="https://www.flaticon.com/free-icons/javascript" title="javascript icons">Javascript icons created by Freepik - Flaticon</a> ·
+                <a href="https://www.flaticon.com/free-icons/typescript" title="typescript icons">Typescript icons created by Freepik - Flaticon</a> ·
+                <a href="https://www.flaticon.com/free-icons/angular" title="angular icons">Angular icons created by pocike - Flaticon</a> ·
+                <a href="https://www.flaticon.com/free-icons/python" title="python icons">Python icons created by Freepik - Flaticon</a> ·
+                <a href="https://www.flaticon.com/free-icons/django" title="django icons">Django icons created by Freepik - Flaticon</a> ·
+                <a href="https://www.flaticon.com/free-icons/mysql" title="mysql icons">Mysql icons created by Freepik - Flaticon</a> ·
+                <a href="https://www.flaticon.com/free-icons/nodejs" title="nodejs icons">Nodejs icons created by Grand Iconic - Flaticon</a> ·
+                <a href="https://www.flaticon.com/free-icons/github" title="github icons">Github icons created by Laisa Islam Ani - Flaticon</a> ·
+                <a href="https://www.flaticon.com/free-icons/figma" title="figma icons">Figma icons created by Freepik - Flaticon</a> ·
+                <a href="https://www.flaticon.com/free-icons/docker" title="docker icons">Docker icons created by Freepik - Flaticon</a> ·
+                <a href="https://www.flaticon.com/free-icons/internet" title="internet icons">Internet icons created by Freepik - Flaticon</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="parallax-container">
+        <div class="parallax-bg parallax-element"></div>
+        <div class="container">
+            <h2 class="scroll-animate" data-i18n="testimonials.title">Testimonials</h2>
+            <div class="testimonials-swiper">
+                <!-- Swiper -->
+                <div class="swiper testimonials-slider">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="testimonial parallax-element">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p data-i18n="testimonials.anel.text">"Amel was my Webflow student, and I can confidently say he is a highly committed and hardworking individual. I've hired him several times since, and he has consistently delivered excellent results. If you're looking for someone who will give their best to complete your Webflow project, look no further—Amel is the right person for the job."</p>
+                                <div class="author">
+                                    <div class="author-avatar">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face&auto=format"
+                                             alt="Anel Fetic" width="80" height="80" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="author-info">
+                                        <h4 data-i18n="testimonials.anel.name">Anel Fetic</h4>
+                                        <span data-i18n="testimonials.anel.position">Webflow Developer</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial parallax-element">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p data-i18n="testimonials.selena.text">"The student exhibited a great deal of enthusiasm and dedication throughout the Personal Development Program. In concrete tasks, he proved to be an excellent and proactive team player, with a high level of engagement in problem solving and overcoming potential conflicts in interpersonal communication. Since the student showed a high level of involvement, as well as great dedication, and excellently demonstrated teamwork, I heartily recommend him to the future employer or collaborator."</p>
+                                <div class="author">
+                                    <div class="author-avatar">
+                                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=80&h=80&fit=crop&crop=face&auto=format"
+                                             alt="Selena Vračar" width="80" height="80" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="author-info">
+                                        <h4 data-i18n="testimonials.selena.name">Selena Vračar</h4>
+                                        <span data-i18n="testimonials.selena.position">M.Psych - Personal Development Consultant</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial parallax-element">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p id="gordana-text" data-i18n="testimonials.gordana.text">
+                                    “Amel has consistently demonstrated a strong commitment to his studies and has shown remarkable progress in mastering the English language, particularly in a business context.<br><br>
+                                    His active participation in class discussions and enthusiasm for learning are evident, and he has often contributed thoughtful insights and valuable perspectives.<br><br>
+                                    He approaches each task with diligence and creativity, often going above and beyond the requirements.<br><br>
+                                    His ability to communicate effectively and work collaboratively will be a great asset in any professional setting.<br><br>
+                                    Based on his academic performance and personal qualities, I am confident that Amel Hasić will excel in any future endeavors he pursues. He is a talented and motivated individual who has the potential to make significant contributions to any organization or program.<br><br>
+                                    I wholeheartedly recommend Amel Hasić for any opportunity he is seeking and believe he will bring both dedication and excellence to his future pursuits.”
+                                </p>
+                                <button type="button" class="read-toggle" data-target="#gordana-text" aria-expanded="false">Read more</button>
+                                <div class="author">
+                                    <div class="author-info">
+                                        <h4 data-i18n="testimonials.gordana.name">Gordana Matorkić</h4>
+                                        <span data-i18n="testimonials.gordana.position">English Teacher</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Add Pagination -->
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="parallax-container">
+        <div class="parallax-bg parallax-element"></div>
+        <div class="container">
+            <h2 class="scroll-animate" data-i18n="contact.title">Get In Touch</h2>
+            <p class="scroll-animate" data-i18n="contact.subtitle">Let's connect and discuss your next project</p>
+            <form class="scroll-animate-scale" id="contactForm">
+                <input type="text" name="name" placeholder="Your Name" data-i18n="contact.name" required class="parallax-element">
+                <input type="email" name="email" placeholder="Please enter your email" data-i18n="contact.email" required class="parallax-element">
+                <input type="tel" name="phone" placeholder="Enter mobile number (optional)" data-i18n="contact.phone" class="parallax-element">
+                <textarea name="message" placeholder="Enter your message" data-i18n="contact.message" required class="parallax-element"></textarea>
+                <button type="submit" class="parallax-element" data-i18n="contact.submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-social">
+                    <div class="social-media">
+                        <a href="https://www.linkedin.com/in/amel-hasi%C4%87-128485247/" class="social-icon linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/amelhasic23" class="social-icon github" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://wa.me/387603103117" class="social-icon whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp: 060 310 3117">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="viber://chat?number=%2B387603103117" class="social-icon viber" target="_blank" rel="noopener noreferrer" aria-label="Viber" title="Viber: 060 310 3117">
+                            <i class="fab fa-viber"></i>
+                        </a>
+                        <a href="tel:+387603103117" class="social-icon phone" aria-label="Call" title="Call: 060 310 3117">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                        <a href="mailto:amelhasic23@outlook.com" class="social-icon email" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Swiper JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+    <!-- Localization JavaScript -->
+    <script src="localization.js" defer></script>
+    <!-- Parallax JavaScript -->
+    <script src="parallax.js" defer></script>
+    
+    <!-- Swiper Initialization -->
+    <script>
+        // Initialize Testimonials Swiper
+        document.addEventListener('DOMContentLoaded', function() {
+            // make swiper accessible for updates after expand/collapse
+            window.testimonialsSwiper = new Swiper('.testimonials-slider', {
+                // Optional parameters
+                direction: 'horizontal',
+                loop: true,
+                autoplay: {
+                    delay: 3500,
+                    disableOnInteraction: false,
+                    pauseOnMouseEnter: true
+                },
+                speed: 900,
+                // Smooth coverflow animation
+                effect: 'coverflow',
+                coverflowEffect: {
+                    rotate: 8,
+                    stretch: 0,
+                    depth: 120,
+                    modifier: 1,
+                    slideShadows: false
+                },
+                centeredSlides: true,
+                slidesPerView: 1,
+                spaceBetween: 24,
+                centerInsufficientSlides: true,
+                breakpoints: {
+                    768: {
+                        slidesPerView: 2,
+                        spaceBetween: 32
+                    },
+                    1024: {
+                        slidesPerView: 2,
+                        spaceBetween: 40
+                    },
+                    1440: {
+                        slidesPerView: 2,
+                        spaceBetween: 48
+                    }
+                },
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                    dynamicBullets: true
+                },
+                grabCursor: true,
+                watchOverflow: true,
+                keyboard: { enabled: true },
+                a11y: { enabled: true }
+            });
+
+            // Read more/less toggle (delegated)
+            document.getElementById('testimonials').addEventListener('click', function(e) {
+                const btn = e.target.closest('.read-toggle');
+                if (!btn) return;
+                const targetSel = btn.getAttribute('data-target');
+                const p = document.querySelector(targetSel);
+                if (!p) return;
+
+                const expanded = p.classList.toggle('expanded');
+                btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+                btn.textContent = expanded ? 'Read less' : 'Read more';
+
+                // Update swiper sizes after height change
+                if (window.testimonialsSwiper) {
+                    window.testimonialsSwiper.update();
+                }
+            });
+        });
+    </script>
+
+    <!-- Move language selector between desktop navbar and mobile menu -->
+    <script>
+		(function () {
+			const mobileSlot = document.getElementById('mobileLanguageSlot');
+			const desktopSlot = document.getElementById('desktopLanguageSlot');
+			const selector = document.getElementById('languageSelector');
+			if (!mobileSlot || !desktopSlot || !selector) return;
+
+			const mql = window.matchMedia('(max-width: 768px)');
+			function placeSelector(e) {
+				const isMobile = (e && e.matches) || mql.matches;
+				if (isMobile) {
+					if (selector.parentElement !== mobileSlot) mobileSlot.appendChild(selector);
+				} else {
+					if (selector.parentElement !== desktopSlot) desktopSlot.appendChild(selector);
+				}
+			}
+
+			if (mql.addEventListener) mql.addEventListener('change', placeSelector);
+			else mql.addListener(placeSelector); // Safari fallback
+			window.addEventListener('orientationchange', placeSelector);
+			placeSelector();
+		})();
+	</script>
+
+    <!-- Removed old per-key i18n fallback for Gordana -->
+    <!-- Added generic i18n fallback to avoid showing raw keys -->
+    <script>
+    (function () {
+        // Save defaults for all i18n elements once
+        const allI18n = document.querySelectorAll('[data-i18n]');
+        allI18n.forEach(el => {
+            if (!el.dataset.defaultText) {
+                el.dataset.defaultText = el.innerHTML.trim();
+            }
+        });
+
+        function fixMissingTranslations(root = document) {
+            root.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                const current = el.innerHTML.trim();
+                if (!current || current === key) {
+                    el.innerHTML = el.dataset.defaultText || current;
+                }
+            });
+        }
+
+        // Run after localization.js applies
+        window.requestAnimationFrame(fixMissingTranslations);
+
+        // Re-run when language is changed via the menu
+        document.addEventListener('click', (e) => {
+            const btn = e.target.closest('.language-option');
+            if (btn) setTimeout(fixMissingTranslations, 60);
+        });
+
+        // Observe DOM changes that might re-apply translations
+        const mo = new MutationObserver(() => {
+            // Throttle minor bursts
+            if (mo._pending) return;
+            mo._pending = true;
+            setTimeout(() => {
+                mo._pending = false;
+                fixMissingTranslations();
+            }, 50);
+        });
+        mo.observe(document.body, { subtree: true, childList: true, characterData: true });
+    })();
+    </script>
+
+    <!-- Lock tab title after localization runs -->
+	<script>
+		document.addEventListener('DOMContentLoaded', function () {
+			// Ensure final tab title is consistent
+			requestAnimationFrame(function () {
+				document.title = 'Amel Hasić - Portfolio';
+			});
+		});
+	</script>
+</body>
+</html>
